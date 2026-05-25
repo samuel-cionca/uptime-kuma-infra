@@ -111,6 +111,12 @@ uptime-kuma/
 
    Wait until it returns the EIP (typically <1 min on Cloudflare/Route53).
 
+   > **Don't skip this step.** The next script requests a Let's Encrypt
+   > certificate via the HTTP-01 challenge, which requires the A record to
+   > be in place and resolving to this EIP. `bootstrap.sh` checks DNS
+   > before invoking certbot and will abort with a clear message if it
+   > isn't ready, but you'll save yourself a round-trip by waiting now.
+
 6. **Deploy the app**
 
    ```bash
