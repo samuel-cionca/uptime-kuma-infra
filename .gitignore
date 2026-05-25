@@ -1,0 +1,17 @@
+# Local config (real secrets/IPs/paths)
+.env
+.env.*
+!.env.example
+# Keys
+*.pem
+*.key
+# Uptime Kuma runtime data (if anyone runs it locally)
+data/
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+# Node (not used today, future-proofing)
+node_modules/
